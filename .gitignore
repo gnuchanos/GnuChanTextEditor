@@ -1,0 +1,11 @@
+/build/
+gnuchan-texteditor
+GnuChanTextEditor-gui
+GnuChanTextEditor-tui
+*.o
+
+# Common artifacts
+__pycache__/
+*.pyc
+*.obj
+*.debug

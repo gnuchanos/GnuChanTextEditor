@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=GnuChan Text Editor (TUI)
+Comment=Terminal text editor
+Exec=GnuChanTextEditor-tui %f
+Terminal=true
+Type=Application
+Categories=Utility;TextEditor;
